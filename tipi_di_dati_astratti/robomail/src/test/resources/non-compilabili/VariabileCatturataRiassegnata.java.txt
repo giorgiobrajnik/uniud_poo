@@ -1,0 +1,15 @@
+import it.uniud.tda.robomail.Person;
+import it.uniud.tda.robomail.State;
+
+import java.util.function.Predicate;
+
+// Non compila: targetState viene riassegnata e non è effectively final.
+class VariabileCatturataRiassegnata {
+    Predicate<Person> esempio() {
+        State targetState = State.TX;
+        Predicate<Person> livesInTarget =
+                person -> person.state() == targetState;
+        targetState = State.CA;
+        return livesInTarget;
+    }
+}

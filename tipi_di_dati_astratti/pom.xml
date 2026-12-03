@@ -17,6 +17,7 @@
         <module>polynomial_mutabile</module>
         <module>matrix</module>
         <module>intranet_universitaria</module>
+        <module>robomail</module>
     </modules>
 
     <properties>
