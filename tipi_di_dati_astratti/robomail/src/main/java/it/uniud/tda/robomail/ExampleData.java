@@ -13,8 +13,6 @@ public final class ExampleData {
                         "anna@example.com", true, "+1-512-555-0101", true),
                 person("Luca", "Bianchi", 17, Gender.MALE, State.KS,
                         "luca@example.com", true, "+1-785-555-0102", true),
-                person("Maya", "Chen", 19, Gender.NON_BINARY, State.TX,
-                        "maya@example.com", false, "+1-512-555-0103", true),
                 person("Sara", "Verdi", 15, Gender.FEMALE, State.CA,
                         "sara@example.com", false, "+1-415-555-0104", false),
                 person("Paolo", "Neri", 45, Gender.MALE, State.NY,

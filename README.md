@@ -1,57 +1,58 @@
-# POO 2026 - Multi-Project Java Workspace
+# POO 2026 - Area di lavoro Java multiprogetto
 
-This is a multi-project Java workspace organized with Maven for the Programming course 2026.
+Questa è un'area di lavoro Java multiprogetto organizzata con Maven per il corso di Programmazione 2026.
 
+Per costruire questi esempi il docente ha fatto uso di strumenti di AI (codex di OpenAI e Copilot di GitHub).
 
-## Getting Started
+## Per iniziare
 
-### 1. Open the Workspace in VS Code
+### 1. Aprire l'area di lavoro in VS Code
 
 ```bash
 code poo-2026.code-workspace
 ```
 
-Or in VS Code: `File` → `Open Workspace from File` → Select `poo-2026.code-workspace`
+Oppure in VS Code: `File` → `Open Workspace from File` → selezionare `poo-2026.code-workspace`
 
-### 2. Install Required Extensions
+### 2. Installare le estensioni richieste
 
-When opening the workspace, VS Code will recommend installing:
+All'apertura dell'area di lavoro, VS Code consiglierà di installare:
 - **Extension Pack for Java** (Red Hat)
 - **Maven for Java** (Microsoft)
 - **Test Runner for Java** (Microsoft)
 - **Debugger for Java** (Microsoft)
 
-### 3. Build the Project
+### 3. Compilare il progetto
 
 ```bash
 mvn clean compile
 ```
 
-### 4. Run Tests
+### 4. Eseguire i test
 
 ```bash
 mvn test
 ```
 
-Or use the VS Code Test Explorer (in the left sidebar).
+Oppure utilizzare l'esplora test di VS Code (nella barra laterale sinistra).
 
-### 5. Run the Application
+### 5. Eseguire l'applicazione
 
 ```bash
 mvn exec:java -Dexec.mainClass="PizzaManagerDemo"
 ```
 
-## Adding New Projects
+## Aggiungere nuovi progetti
 
-To add a new independent project:
+Per aggiungere un nuovo progetto indipendente:
 
-1. Create a new directory in the root (e.g., `progetto-2`)
-2. Create the Maven structure:
+1. Creare una nuova cartella nella directory principale (ad esempio, `progetto-2`)
+2. Creare la struttura Maven:
    ```bash
    mkdir -p progetto-2/src/{main/java,test/java}
    ```
-3. Create a `pom.xml` file (use [pom.xml](esempio-pizzeria/pom.xml) as a template)
-4. Update `poo-2026.code-workspace` to include the new folder:
+3. Creare un file `pom.xml` (usare [pom.xml](esempio-pizzeria/pom.xml) come modello)
+4. Aggiornare `poo-2026.code-workspace` per includere la nuova cartella:
    ```json
    {
      "folders": [
@@ -61,67 +62,67 @@ To add a new independent project:
    }
    ```
 
-## Maven Commands
+## Comandi Maven
 
-| Command | Purpose |
+| Comando | Scopo |
 |---------|---------|
-| `mvn clean` | Remove build artifacts |
-| `mvn compile` | Compile source code |
-| `mvn test` | Run unit tests |
-| `mvn package` | Create JAR file |
-| `mvn install` | Install to local repository |
-| `mvn clean install` | Full build cycle |
+| `mvn clean` | Rimuovere i file generati dalla compilazione |
+| `mvn compile` | Compilare il codice sorgente |
+| `mvn test` | Eseguire i test unitari |
+| `mvn package` | Creare il file JAR |
+| `mvn install` | Installare nel repository locale |
+| `mvn clean install` | Eseguire il ciclo completo di compilazione |
 
-## Java Version
+## Versione di Java
 
-This project uses Java 11. Ensure you have JDK 11 or later installed:
+Questo progetto utilizza Java 11. Assicurarsi di avere installato JDK 11 o una versione successiva:
 
 ```bash
 java -version
 javac -version
 ```
 
-## Testing
+## Test
 
-Tests are located in `src/test/java/`. They use JUnit 5.
+I test si trovano in `src/test/java/` e utilizzano JUnit 5.
 
-Run specific test:
+Eseguire un test specifico:
 ```bash
 mvn test -Dtest=MenuItemTest
 ```
 
-Run all tests:
+Eseguire tutti i test:
 ```bash
 mvn test
 ```
 
-## Troubleshooting
+## Risoluzione dei problemi
 
-### Java Extension Not Found
-Make sure to install the Extension Pack for Java. Go to Extensions (Ctrl+Shift+X) and search for "Extension Pack for Java".
+### Estensione Java non trovata
+Assicurarsi di installare l'Extension Pack for Java. Andare in Estensioni (Ctrl+Shift+X) e cercare "Extension Pack for Java".
 
-### Maven Not Found
-Install Maven:
+### Maven non trovato
+Installare Maven:
 ```bash
 # Linux/macOS
-brew install maven  # or apt-get install maven
+brew install maven  # oppure apt-get install maven
 
 # Windows
 choco install maven
 ```
 
-Verify: `mvn -version`
+Verificare l'installazione: `mvn -version`
 
-### Classes Not Found During Compilation
-Run `mvn clean compile` to rebuild the entire project.
+### Classi non trovate durante la compilazione
+Eseguire `mvn clean compile` per ricompilare l'intero progetto.
 
-### Tests Not Running
-1. Ensure test files are in `src/test/java/`
-2. Test class names should end with `Test`
-3. Test methods should be annotated with `@Test` (JUnit 5)
+### I test non vengono eseguiti
+1. Assicurarsi che i file di test si trovino in `src/test/java/`
+2. I nomi delle classi di test devono terminare con `Test`
+3. I metodi di test devono essere annotati con `@Test` (JUnit 5)
 
-## Useful Links
+## Link utili
 
-- [Maven Documentation](https://maven.apache.org/)
-- [JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/)
-- [VS Code Java Extension](https://code.visualstudio.com/docs/languages/java)
+- [Documentazione di Maven](https://maven.apache.org/)
+- [Guida utente di JUnit 5](https://junit.org/junit5/docs/current/user-guide/)
+- [Estensione Java per VS Code](https://code.visualstudio.com/docs/languages/java)
